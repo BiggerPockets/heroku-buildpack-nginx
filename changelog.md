@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [unreleased] - XXXX-XX-XX
 ### Changes
 - Update Nginx to 1.26.1
+- Support heroku-26
 
 ## [1.11] - 2024-05-29
 ### Changes
